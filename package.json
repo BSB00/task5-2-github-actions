@@ -1,0 +1,16 @@
+{
+  "name": "task52-github-actions",
+  "version": "1.0.0",
+  "description": "Node.js application with GitHub Actions CI pipeline",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.4"
+  }
+}
